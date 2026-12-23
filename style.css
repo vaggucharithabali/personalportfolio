@@ -1,0 +1,415 @@
+
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f6fa;
+}
+
+/* Navigation */
+.navbar-brand {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Home Section */
+.hero {
+    background: linear-gradient(135deg, #172554, #2563eb);
+    color: white;
+    text-align: center;
+    padding: 110px 20px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    font-weight: bold;
+}
+
+.hero h3 {
+    margin: 20px 0;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* Common Sections */
+.section {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.section h2 {
+    color: #172554;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+/* Cards */
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Skills */
+.skill {
+    background-color: #dbeafe;
+    color: #172554;
+    padding: 20px;
+    margin-bottom: 15px;
+    text-align: center;
+    font-weight: bold;
+    border-radius: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+.profile-img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid white;
+    margin-bottom: 25px;
+}
+/* Profile Photo Styling */
+.profile-photo {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    display: block;
+    margin: 20px auto;
+}
+/* Home Section Design */
+.hero {
+    min-height: 90vh;
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: white;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.hero .container {
+    width: 100%;
+}
+
+.hero h1 {
+    font-size: 42px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+.hero h3 {
+    color: #93c5fd;
+    font-size: 24px;
+}
+
+.hero p {
+    font-size: 17px;
+    margin: 20px 0;
+}
+
+.hero .btn {
+    padding: 12px 28px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero .btn:hover {
+    transform: translateY(-3px);
+    background-color: #2563eb;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero h3 {
+        font-size: 19px;
+    }
+}
+/* Home Section Design */
+.hero {
+    min-height: 90vh;
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: white;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.hero .container {
+    width: 100%;
+}
+
+.hero h1 {
+    font-size: 42px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+.hero h3 {
+    color: #93c5fd;
+    font-size: 24px;
+}
+
+.hero p {
+    font-size: 17px;
+    margin: 20px 0;
+}
+
+.hero .btn {
+    padding: 12px 28px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero .btn:hover {
+    transform: translateY(-3px);
+    background-color: #2563eb;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero h3 {
+        font-size: 19px;
+    }
+}
+/* Skills Section */
+
+#skills {
+    padding: 70px 20px;
+    background-color: #f1f5f9;
+    text-align: center;
+}
+
+#skills h2 {
+    color: #1e3a8a;
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+#skills .card {
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+#skills .card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+#skills h4 {
+    color: #2563eb;
+    font-weight: bold;
+}
+/* Projects Section */
+
+#projects {
+    padding: 70px 20px;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+#projects h2 {
+    color: #1e3a8a;
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+#projects .card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 25px;
+    transition: 0.3s;
+}
+
+#projects .card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+#projects h4 {
+    color: #2563eb;
+    font-weight: bold;
+}
+
+#projects p {
+    color: #475569;
+    line-height: 1.7;
+}
+/* Contact Section */
+
+#contact {
+    padding: 70px 20px;
+    background: #f1f5f9;
+    text-align: center;
+}
+
+#contact h2 {
+    color: #1e3a8a;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+#contact p {
+    color: #475569;
+    font-size: 17px;
+    margin: 15px 0;
+}
+
+#contact a {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#contact a:hover {
+    background: #1e40af;
+    transform: translateY(-3px);
+}
+
+/* Footer */
+
+footer {
+    background: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 0;
+}
+/* Smooth Scrolling */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 768px) {
+
+    .hero {
+        min-height: 80vh;
+        padding: 40px 15px;
+    }
+
+    .profile-photo {
+        width: 150px;
+        height: 150px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero h3 {
+        font-size: 18px;
+    }
+
+    .section {
+        padding: 40px 15px;
+    }
+
+    #skills,
+    #projects,
+    #contact {
+        padding: 40px 15px;
+    }
+
+    .navbar-brand {
+        font-size: 20px;
+    }
+}
+/* Back to Top Button */
+
+.back-to-top {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 45px;
+    height: 45px;
+    background: #2563eb;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    text-decoration: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    z-index: 1000;
+}
+
+.back-to-top:hover {
+    background: #1e40af;
+    color: white;
+}
+/* Home Section Animations */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero .container {
+    animation: fadeIn 1.2s ease-in-out;
+}
+
+.profile-photo {
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+/* Button Animation */
+
+.hero .btn {
+    transition: all 0.3s ease;
+}
+
+.hero .btn:hover {
+    transform: scale(1.08);
+}
